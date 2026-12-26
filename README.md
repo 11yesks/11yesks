@@ -1,7 +1,8 @@
 ⠀               [**私は孤独なので、他人に触れられることにとても感謝しています。しかし同時に、それに対して非常に恐怖も感じています**]
              
 
-<img width="730" height="516" alt="1795533825467_5552942875600115574_5552942875600115574_6baa6c4338c3c7a8d7d53e21558863e5" src="https://github.com/user-attachments/assets/5b3c7175-2acf-47dd-8785-6c92700b636c" />
+<img width="800" height="733" alt="image" src="https://github.com/user-attachments/assets/14c6e9e3-7702-4a24-8ea3-9254798b97b6" />
+
 
 
 
