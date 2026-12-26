@@ -1,9 +1,11 @@
 ⠀               [**私は孤独なので、他人に触れられることにとても感謝しています。しかし同時に、それに対して非常に恐怖も感じています**]
              
 
-⠀⠀⠀⠀⠀⠀
-    <img width="1200" height="675" alt="image" src="https://github.com/user-attachments/assets/f0751565-97b3-4b7e-adcc-6411f4e9a337" />
+<img width="730" height="516" alt="1795533825467_5552942875600115574_5552942875600115574_6baa6c4338c3c7a8d7d53e21558863e5" src="https://github.com/user-attachments/assets/5b3c7175-2acf-47dd-8785-6c92700b636c" />
 
-                                                              [会いたい人がいるなら、もうあなたは孤独ではありません。]
+
+
+
+                                   会いたい人がいるなら、もうあなたは孤独ではありません
 
 
